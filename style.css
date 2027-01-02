@@ -54,3 +54,21 @@ h3{font-family:Archivo,sans-serif;font-weight:700;font-size:1.45rem;margin:0}
  border-top:3px solid var(--ink);margin-top:60px;padding:20px clamp(20px,5vw,72px);font-size:.8rem;color:var(--muted)}
 @media(max-width:860px){.hero{grid-template-columns:1fr}.project.featured{grid-template-columns:1fr}
  .portrait{order:-1}.diagram{display:none}}
+
+/* ===== Design C: engineering blueprint ===== */
+:root{--paper:#EEF2F5;--ink:#14273D;--red:#E85D1F;--muted:#5A6B7A}
+body{background:
+ linear-gradient(rgba(20,39,61,.07) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(20,39,61,.07) 1px,transparent 1px),var(--paper);
+ background-size:28px 28px,28px 28px}
+.topbar{border-bottom:2.5px solid var(--ink);background:rgba(238,242,245,.85)}
+.wordmark{letter-spacing:.04em}
+.hero h1{color:var(--ink)}
+.label{color:var(--red)}
+.stats,.diagram,.section-title,.role{border-color:var(--ink)}
+.portrait img{border:2px solid var(--ink);filter:saturate(.85) contrast(1.05)}
+.corner.tl,.corner.tr,.corner.bl,.corner.br{border-color:var(--red)}
+.project,.timeline span{background:rgba(255,255,255,.72);border-color:var(--ink)}
+.qr-note{color:var(--ink)}
+.diagram svg path[stroke="#E03A1E"]{stroke:#E85D1F}
+.statusbar{border-top:2.5px solid var(--ink)}
